@@ -1,0 +1,8 @@
+{
+  "appId": "com.robotnusantara.app",
+  "appName": "Robot Nusantara",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0f172a"
+  }
+}
